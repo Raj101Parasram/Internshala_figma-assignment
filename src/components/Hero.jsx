@@ -16,7 +16,7 @@ function Hero() {
           ch<span className="highlight-pink">anging</span>
           the
           <span className="highlight-green">status</span>
-          Quo
+          Quo with
         </h1>
 
       <p>

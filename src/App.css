@@ -6,6 +6,7 @@
 
 body{
   font-family:sans-serif;
+  overflow-x:hidden;
 }
 
 section{
@@ -383,47 +384,240 @@ li{
 }
 
 
-@media(max-width:768px){
+@media (max-width: 768px){
 
-.nav-links{
- display:none;
-}
 
-.hero h1{
- font-size:42px;
- width:100%;
-}
+  *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+  }
 
-.hero p{
- width:100%;
-}
+  section{
+    padding:50px 20px;
+  }
 
-.aboutus-section,
-.services-section,
-.testimonials-section,
-.footer{
- flex-direction:column;
-}
+  /* Navbar */
 
-.aboutus-section img,
-.services-section img{
- width:100%;
- margin-left:0;
-}
+  /* Hide desktop menu */
+  .nav-links{
+    display:none;
+  }
 
-.offer-item{
- flex-direction:column;
- gap:20px;
- text-align:left;
-}
+  /* Show hamburger icon */
+  .menuicon{
+    display:block;
+    font-size:28px;
+    cursor:pointer;
+    border:none;
+    background:none;
+  }
 
-.newsletter-section h2{
- width:100%;
- font-size:42px;
-}
+  /* Mobile popup menu */
+  .mobile-menu{
+    position:absolute;
+    top:70px;
+    right:10px;
 
-.footer{
- text-align:center;
-}
+    width:180px;
+
+    background:white;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+
+    border-radius:12px;
+
+    padding:15px;
+
+    z-index:999;
+
+    display:flex;
+    flex-direction:column;
+
+    gap:10px;
+  }
+
+  .mobile-menu li{
+    list-style:none;
+
+    cursor:pointer;
+
+    padding:12px;
+
+    border-radius:8px;
+
+    transition:0.3s;
+  }
+
+  .mobile-menu li:hover{
+    background:#f3f3f3;
+  }
+
+
+  /* Hero */
+  .hero{
+    gap:30px;
+  }
+
+  .hero h1{
+    font-size:20px;
+    width:100%;
+    line-height:1.2;
+  }
+
+  .hero p{
+    width:100%;
+    font-size:12px;
+  }
+
+  .hero-images{
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+  }
+
+  .hero-images img{
+    width:80px;
+    height:80px;
+    margin:auto;
+  }
+
+  /* About */
+  .aboutus-section{
+    flex-direction:column;
+    text-align:center;
+    gap:30px;
+  }
+
+  .aboutus-section img{
+    width:80%;
+    margin-left:0;
+  }
+
+  .about-section h1{
+    width:100%;
+    font-size:30px;
+  }
+
+  .about-section p{
+    width:100%;
+    font-size:12px;
+  }
+
+  .about-section button{
+    width:100%;
+    border:none;
+    cursor:pointer;
+    background:none;
+    font-size:12px;
+  }
+
+  /* Services */
+  .services-section{
+    flex-direction:column;
+    gap:30px;
+  }
+
+  .services-section img{
+    width:80%;
+    margin:auto;
+  }
+
+  .services-content h1{
+    width:100%;
+    font-size:36px;
+  }
+
+  .services-content p{
+    width:100%;
+    font-size:14px;
+  }
+
+  /* Offers */
+  .offers-section h1{
+    width:100%;
+    font-size:36px;
+    text-align:center;
+  }
+
+  .offer-item{
+    flex-direction:column;
+    gap:15px;
+    text-align:center;
+  }
+
+  .offer-item p{
+    width:100%;
+    text-align:center;
+    font-size:14px;
+  }
+
+  .offer-item h2{
+    width:100%;
+    font-size:28px;
+    text-align:center;
+  }
+
+  .offer-item span{
+    width:100%;
+    text-align:center;
+  }
+
+  /* Testimonials */
+  .testimonials-section{
+    flex-direction:column;
+    gap:30px;
+  }
+
+  .testimonials-content{
+    width:100%;
+    margin:0;
+  }
+
+  .testimonials-content h2{
+    font-size:34px;
+  }
+
+  .testimonials-content p{
+    width:100%;
+    font-size:15px;
+    line-height:1.8;
+    padding:25px;
+    word-break:normal;
+  }
+
+  .testimonial-img{
+    width:100%;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+  }
+
+  .testimonial-img img{
+    width:60px;
+    height:60px;
+    margin:auto;
+  }
+
+  /* Newsletter */
+  .newsletter-section h2{
+    width:100%;
+    font-size:38px;
+  }
+
+  .newsletter-section p{
+    width:100%;
+    font-size:14px;
+  }
+
+  /* Footer */
+  .footer{
+    flex-direction:column;
+    gap:30px;
+    text-align:center;
+  }
+
+  .footer ul{
+    padding-top:10px;
+    gap:10px;
+  }
 
 }

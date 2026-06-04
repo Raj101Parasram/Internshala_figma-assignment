@@ -1,6 +1,9 @@
-
+import { useState } from "react";
 
 function Navbar() {
+
+  const [showMenu, setShowMenu] = useState(false);
+
   return (
     <nav className="navbar">
         <h2>Elementum</h2>
@@ -28,7 +31,34 @@ function Navbar() {
           </li>
         
         </ul>
-        <button className="menuicon">☰</button>
+        
+        <button className="menuicon" onClick={() => setShowMenu(!showMenu)}>  ☰  </button>
+
+        {showMenu && (
+        <ul className="mobile-menu">
+
+          <li onClick={() => {document.getElementById("home").scrollIntoView({behavior: "smooth"}); setShowMenu(false);}}>
+            Home
+          </li>
+
+          <li onClick={() => {document.getElementById("studio").scrollIntoView({  behavior: "smooth"});setShowMenu(false); }}>
+            Studio
+          </li>
+
+          <li onClick={() => {document.getElementById("services").scrollIntoView({  behavior: "smooth"});setShowMenu(false)}}>
+            Services
+          </li>
+
+          <li onClick={() => {document.getElementById("contact").scrollIntoView({  behavior: "smooth"});setShowMenu(false);}}>
+            Contact
+          </li>
+
+          <li onClick={() => { document.getElementById("faq").scrollIntoView({   behavior: "smooth" }); setShowMenu(false);}}>
+            FAQ's
+          </li>
+
+        </ul>
+      )}
     </nav>
   );
 }
